@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title> -->
+    <style>
+        body {
+            margin: 0;
+            width: 1080px;
+            height: 1350px;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #f8fafc;
+            font-family: 'Segoe UI', sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 90px;
+            box-sizing: border-box;
+        }
+    
+        .badge {
+            background: #38bdf8;
+            color: #0f172a;
+            font-weight: 800;
+            padding: 12px 24px;
+            border-radius: 8px;
+            width: fit-content;
+            font-size: 26px;
+            letter-spacing: 2px;
+        }
+    
+        .headline {
+            font-size: 76px;
+            font-weight: 800;
+            line-height: 1.15;
+            margin-bottom: 36px;
+        }
+    
+        .subtext {
+            font-size: 38px;
+            color: #cbd5e1;
+            line-height: 1.5;
+        }
+    
+        .footer {
+            font-size: 28px;
+            color: #64748b;
+            border-top: 2px solid #334155;
+            padding-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="badge">{{CATEGORY}}</div>
+    <div>
+        <div class="headline">{{HEADLINE}}</div>
+        <div class="subtext">{{SUBTEXT}}</div>
+    </div>
+    <div class="footer">@nmfuturetech • Daily Insights</div>
+</body>
+</html>
