@@ -1,6 +1,8 @@
 import time
 import requests
 
+from app.core.exceptions import ServiceUnavailableError
+
 GRAPH_API_BASE = "https://graph.facebook.com/v27.0"
 
 
@@ -21,7 +23,9 @@ def publish_image_to_instagram(
 
     creation_id = res.get("id")
     if not creation_id:
-        raise RuntimeError(f"Failed to create media container: {res}")
+        raise ServiceUnavailableError(
+            message="Failed to create Instagram media container", data=res
+        )
 
     # Brief pause for Meta servers to fetch and process the image
     time.sleep(5)
