@@ -9,9 +9,9 @@ from app.core.config import (
 )
 from app.core.exceptions import BadRequestError, ServiceUnavailableError
 from app.modules.pipeline.schemas import GenerateRequest, PipelineResult
-from app.modules.providers.content_gen import generate_post_content
-from app.modules.providers.image_gen import render_post_image
-from app.modules.providers.publisher import publish_image_to_instagram
+from app.modules.pipeline.providers.content_gen import generate_post_content
+from app.modules.pipeline.providers.image_gen import render_post_image
+from app.modules.pipeline.providers.publisher import publish_image_to_instagram
 
 
 def execute_pipeline(req: GenerateRequest) -> tuple[str, PipelineResult]:

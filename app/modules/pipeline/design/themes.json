@@ -1,0 +1,72 @@
+{
+  "midnight_cyber": {
+    "bg_1": "#070b14",
+    "bg_2": "#10192b",
+    "text_main": "#f8fafc",
+    "text_muted": "#cbd5e1",
+    "accent": "#22d3ee",
+    "accent_2": "#6366f1",
+    "badge_bg": "rgba(34, 211, 238, 0.14)",
+    "badge_border": "rgba(34, 211, 238, 0.5)",
+    "badge_text": "#67e8f9",
+    "card_border": "rgba(255, 255, 255, 0.08)",
+    "footer_text": "#94a3b8",
+    "pattern_color": "rgba(255, 255, 255, 0.06)"
+  },
+  "sunset_pulse": {
+    "bg_1": "#160c0e",
+    "bg_2": "#241217",
+    "text_main": "#f8fafc",
+    "text_muted": "#e2d4d7",
+    "accent": "#fb7185",
+    "accent_2": "#f59e0b",
+    "badge_bg": "rgba(251, 113, 133, 0.16)",
+    "badge_border": "rgba(251, 113, 133, 0.5)",
+    "badge_text": "#fda4af",
+    "card_border": "rgba(255, 255, 255, 0.08)",
+    "footer_text": "#a1a1aa",
+    "pattern_color": "rgba(255, 255, 255, 0.06)"
+  },
+  "emerald_dark": {
+    "bg_1": "#061412",
+    "bg_2": "#0c241f",
+    "text_main": "#f8fafc",
+    "text_muted": "#cbd5e1",
+    "accent": "#34d399",
+    "accent_2": "#14b8a6",
+    "badge_bg": "rgba(52, 211, 153, 0.14)",
+    "badge_border": "rgba(52, 211, 153, 0.45)",
+    "badge_text": "#6ee7b7",
+    "card_border": "rgba(255, 255, 255, 0.08)",
+    "footer_text": "#94a3b8",
+    "pattern_color": "rgba(255, 255, 255, 0.06)"
+  },
+  "cream_editorial": {
+    "bg_1": "#f7f4ee",
+    "bg_2": "#ece6da",
+    "text_main": "#18181b",
+    "text_muted": "#4b5563",
+    "accent": "#e11d48",
+    "accent_2": "#f97316",
+    "badge_bg": "#18181b",
+    "badge_border": "#18181b",
+    "badge_text": "#f7f4ee",
+    "card_border": "rgba(24, 24, 27, 0.12)",
+    "footer_text": "#52525b",
+    "pattern_color": "rgba(24, 24, 27, 0.08)"
+  },
+  "royal_violet": {
+    "bg_1": "#120820",
+    "bg_2": "#1f0e38",
+    "text_main": "#f8fafc",
+    "text_muted": "#d4d4d8",
+    "accent": "#c084fc",
+    "accent_2": "#facc15",
+    "badge_bg": "rgba(192, 132, 252, 0.16)",
+    "badge_border": "rgba(192, 132, 252, 0.5)",
+    "badge_text": "#e9d5ff",
+    "card_border": "rgba(255, 255, 255, 0.08)",
+    "footer_text": "#94a3b8",
+    "pattern_color": "rgba(255, 255, 255, 0.06)"
+  }
+}
