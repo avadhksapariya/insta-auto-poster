@@ -1,5 +1,5 @@
 import json
-import random
+import threading
 
 from pathlib import Path
 
@@ -9,17 +9,33 @@ DESIGN_DIR = Path(__file__).resolve().parent
 THEMES: dict[str, dict[str, str]] = json.loads(
     (DESIGN_DIR / "themes.json").read_text(encoding="utf-8")
 )
-
+THEME_NAMES = list(THEMES.keys())
 LAYOUTS = ("editorial_left", "centered_impact", "split_accent")
+GRAPHIC_NAMES = list(GRAPHICS.keys())
+
+
+_lock = threading.Lock()
+_state = {
+    "theme_idx": 0,
+    "layout_idx": 0,
+    "graphic_idx": 0,
+}
+
+
+def _next_item(items: list[str] | tuple[str, ...], key: str) -> str:
+    with _lock:
+        idx = _state[key] % len(items)
+        _state[key] = (idx + 1) % len(items)
+        return items[idx]
 
 
 def resolve_design(
     theme: str | None = None, layout: str | None = None, graphic: str | None = None
 ) -> dict:
-    resolved_theme = theme if theme in THEMES else random.choice(list(THEMES.keys()))
-    resolved_layout = layout if layout in LAYOUTS else random.choice(LAYOUTS)
+    resolved_theme = theme if theme in THEMES else _next_item(THEME_NAMES, "theme_idx")
+    resolved_layout = layout if layout in LAYOUTS else _next_item(LAYOUTS, "layout_idx")
     resolved_graphic = (
-        graphic if graphic in GRAPHICS else random.choice(list(GRAPHICS.keys()))
+        graphic if graphic in GRAPHICS else _next_item(GRAPHIC_NAMES, "graphic_idx")
     )
 
     palette = THEMES[resolved_theme]

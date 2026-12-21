@@ -30,15 +30,24 @@ def execute_pipeline(req: GenerateRequest) -> tuple[str, PipelineResult]:
     # 2. Render template to JPEG
     filename = f"{uuid.uuid4().hex[:10]}.jpg"
     local_path = OUTPUT_DIR / filename
-    render_post_image(content=content, output_path=str(local_path))
+
+    local_path_str, design = render_post_image(
+        content=content,
+        output_path=str(local_path),
+    )
 
     public_url = f"{PUBLIC_BASE_URL}/media/{filename}" if PUBLIC_BASE_URL else None
 
     result = PipelineResult(
         state="rendered",
-        local_file=str(local_path),
+        local_file=local_path_str,
         public_file=public_url,
         generated_content=content,
+        design={
+            "theme": design["theme"],
+            "layout": design["layout"],
+            "graphic": design["graphic"],
+        },
     )
 
     # 3. Publish to Instagram if requested

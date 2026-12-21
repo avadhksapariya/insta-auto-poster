@@ -14,11 +14,7 @@ def render_post_image(
     index_label: str = "01",
 ) -> tuple[str, dict]:
     try:
-        design = resolve_design(
-            theme=content.theme,
-            layout=content.layout,
-            graphic=content.graphic,
-        )
+        design = resolve_design()
 
         # Wrap the CSS variables inside a :root block
         theme_block = f":root {{\n{design['css_vars']}\n}}"
