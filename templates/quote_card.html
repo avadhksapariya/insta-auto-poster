@@ -160,8 +160,24 @@
         }
 
         .layout-split_accent .content {
-            border-left: 10px solid var(--accent);
-            padding-left: 44px;
+            position: relative;
+            border-left: none;
+            padding-left: 42px;
+        }
+
+        .layout-split_accent .content::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 8px;
+            width: 8px;
+            height: 110px;
+            border-radius: 999px;
+            background: linear-gradient(
+                180deg,
+                var(--accent),
+                var(--accent-2)
+            );
         }
 
         .layout-split_accent .accent-line {
